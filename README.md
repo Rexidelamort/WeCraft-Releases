@@ -8,7 +8,7 @@ Ce dépôt contient les **versions publiques du launcher WeCraft**, télécharge
 
 > **ReLaunch, le launcher qu'on a envie de relancer.**
 
-WeCraft Launcher et ReLaunch, le launcher des events du RE, ne font plus qu'un. Plutôt que de développer deux launchers qui font la même chose et de se faire concurrence, on réunit les deux projets dans une seule appli : **le nom ReLaunch, l'identité WeCraft** (le phénix).
+Développé par [WECRAFT inc](https://github.com/WECRAFT-inc), ce projet réunit WeCraft Launcher et ReLaunch, le launcher des events du RE, qui ne font plus qu'un. Plutôt que de développer deux launchers qui font la même chose et de se faire concurrence, on réunit les deux projets dans une seule appli : **le nom ReLaunch, l'identité WeCraft** (le phénix).
 
 Avec ReLaunch, la « two-week Minecraft phase » n'a plus de raison d'être : un launcher complet, des events, et de quoi découvrir en continu ce que la scène Minecraft francophone propose.
 
@@ -37,3 +37,9 @@ Avec ReLaunch, la « two-week Minecraft phase » n'a plus de raison d'être : un
 1. Ouvre l'onglet [Releases](../../releases) et télécharge la dernière version de l'installeur pour Windows.
 2. Lance l'installeur et suis les étapes.
 3. Les mises à jour suivantes sont proposées directement depuis le launcher.
+
+---
+
+## Développement
+
+ReLaunch est développé par l'organisation GitHub [**WECRAFT inc**](https://github.com/WECRAFT-inc).
